@@ -1,0 +1,34 @@
+Acme Cloud - Support Runbook (Sample)
+=====================================
+
+This is generic sample content for demonstrating retrieval-augmented
+generation. It is intentionally written as plain text to show that the
+ingestion pipeline handles both .md and .txt files.
+
+Common issue: Deployment stuck in "building"
+--------------------------------------------
+If a deployment has been in the "building" state for more than 10 minutes,
+first check the build logs for dependency errors. Most stuck builds are caused
+by a failing package install or a missing environment variable. Ask the
+customer to confirm their build command and that all required environment
+variables are set in the project settings. Re-triggering the deploy resolves
+the majority of transient cases.
+
+Common issue: Custom domain not resolving
+-----------------------------------------
+After a customer adds a custom domain, DNS changes can take up to 24 hours to
+propagate. Verify that the customer added the CNAME record exactly as shown in
+the dashboard. SSL certificates are issued automatically once DNS resolves
+correctly, which can take an additional 15 minutes.
+
+Common issue: Hitting the storage limit
+---------------------------------------
+When a project exceeds its plan's storage limit, new deployments are blocked.
+Advise the customer to remove unused build artifacts or upgrade their plan.
+Storage usage is shown on the project overview page and updates hourly.
+
+Escalation path
+---------------
+Tier 1 handles configuration and how-to questions. Escalate to Tier 2 for
+platform outages, billing disputes over $500, and suspected security issues.
+Security incidents must be escalated immediately, regardless of severity.

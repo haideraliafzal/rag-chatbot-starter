@@ -1,0 +1,15 @@
+# LLM + embeddings
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# Local vector store (no paid DB required)
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+
+# API
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# Config
+python-dotenv>=1.0.0
